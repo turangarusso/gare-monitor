@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:15:11Z",
+ "updated": "2026-11-30T16:54:43Z",
  "avvisi": [
   {
    "id": "41e04ab1-7efb-4590-880b-bdd44382ec33",
@@ -367,6 +367,29 @@
    "scadenza": "2026-12-04",
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/4bb34673-690a-42d3-b9a8-2fd04d6f9cdf",
    "link_gara": "https://app.albofornitori.it/alboeproc/albo_aspragusa",
+   "punteggio": 2
+  },
+  {
+   "id": "18025de4-9180-424d-922a-a71be865b7a8",
+   "momento": "manifestazione",
+   "titolo": "Servizio continuativo di manutenzione tecnica e assistenza dei siti web in gestione alla Fondazione Dolomiti UNESCO (Lotto 1)",
+   "descrizione": "Servizio continuativo di manutenzione tecnica e assistenza dei siti web in gestione alla Fondazione Dolomiti UNESCO",
+   "ente": "DOLOMITI - DOLOMITEN - DOLOMITES - DOLOMITIS UNESCO",
+   "cf_ente": "93044760259",
+   "cig": "BE0469FCF3",
+   "categorie": [
+    "Servizi di assistenza informatica e di supporto"
+   ],
+   "natura": "servizi",
+   "valore": 22000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "ITALIA",
+   "regione": null,
+   "pubblicazione": "2026-11-30",
+   "scadenza": "2026-12-13",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/18025de4-9180-424d-922a-a71be865b7a8",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/2edfaee72e788de4",
    "punteggio": 2
   }
  ]
