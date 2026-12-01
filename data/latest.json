@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:07:33Z",
+ "updated": "2026-12-01T23:52:14Z",
  "avvisi": [
   {
    "id": "41e04ab1-7efb-4590-880b-bdd44382ec33",
@@ -368,6 +368,98 @@
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/18025de4-9180-424d-922a-a71be865b7a8",
    "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/2edfaee72e788de4",
    "punteggio": 2
+  },
+  {
+   "id": "84f064f6-2eda-496e-b031-c966844dc79f",
+   "momento": "gara",
+   "titolo": "AFFIDAMENTO DI SERVIZI DI SUPPORTO GESTIONALE ED OPERATIVO PER PROCEDIMENTI AMMINISTRATIVI E GESTIONALI",
+   "descrizione": "SERVIZI DI SUPPORTO GESTIONALE ED OPERATIVO PER PROCEDIMENTI AMMINISTRATIVI E GESTIONALI",
+   "ente": "COMUNE DI POSITANO",
+   "cf_ente": "80025630650",
+   "cig": "BE0A363A6C",
+   "categorie": [
+    "Servizi informatici: consulenza, sviluppo di software, Internet e supporto"
+   ],
+   "natura": "servizi",
+   "valore": 129730.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Salerno",
+   "regione": "Campania",
+   "pubblicazione": "2026-12-01",
+   "scadenza": "2026-12-18",
+   "url": "https://pubblicitalegale.anticorruzione.it/bandi/84f064f6-2eda-496e-b031-c966844dc79f",
+   "link_gara": "https://app.albofornitori.it/alboeproc/albo_comunepositano",
+   "punteggio": 5
+  },
+  {
+   "id": "61a68961-fa6e-422a-8dea-8af47144a93a",
+   "momento": "manifestazione",
+   "titolo": "L’AFFIDAMENTO DEL SERVIZIO INFORMATICO SAAS PER LA GESTIONE DIGITALIZZATA DELLE RICHIESTE TRASFERTE E DELLE NOTE SPESE",
+   "descrizione": "L’AFFIDAMENTO DEL SERVIZIO INFORMATICO SAAS PER LA GESTIONE DIGITALIZZATA DELLE RICHIESTE TRASFERTE E DELLE NOTE SPESE",
+   "ente": "FEDERAZIONE ITALIANA NUOTO",
+   "cf_ente": "05284670584",
+   "cig": "BE0C8C4305",
+   "categorie": [
+    "Servizi di fornitura di software"
+   ],
+   "natura": "servizi",
+   "valore": 215000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "ITALIA",
+   "regione": null,
+   "pubblicazione": "2026-12-01",
+   "scadenza": "2026-12-09",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/61a68961-fa6e-422a-8dea-8af47144a93a",
+   "link_gara": "https://federnuoto.acquistitelematici.it/tender/61",
+   "punteggio": 1
+  },
+  {
+   "id": "6c36cf68-86ff-4d4a-9261-13b50314cf4c",
+   "momento": "manifestazione",
+   "titolo": "Fornitura di Licenze duso della banca dati dei grafi stradali HERE",
+   "descrizione": "S - 53128 - Fornitura di Licenze banca dati dei grafi stradali HERE",
+   "ente": "CONSIP S.P.A.",
+   "cf_ente": "05359681003",
+   "cig": "BE0CDBBBDF",
+   "categorie": [
+    "Pacchetti software e sistemi di informazione"
+   ],
+   "natura": "forniture",
+   "valore": 215000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Roma",
+   "regione": "Lazio",
+   "pubblicazione": "2026-12-01",
+   "scadenza": "2026-12-21",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/6c36cf68-86ff-4d4a-9261-13b50314cf4c",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/881356f97512aa95",
+   "punteggio": 1
+  },
+  {
+   "id": "73aa626a-3334-4a41-a841-88657d9b4101",
+   "momento": "gara",
+   "titolo": "Servizio Di Implementazione E Manutenzione Del Sistema Di Protocollazione Brianzacque",
+   "descrizione": "Servizio Di Implementazione E Manutenzione Del Sistema Di Protocollazione Brianzacque",
+   "ente": "BRIANZACQUE S.R.L.",
+   "cf_ente": "03988240960",
+   "cig": "BE04213C63",
+   "categorie": [
+    "Servizi di implementazione di software"
+   ],
+   "natura": "servizi",
+   "valore": 234000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "MONZA",
+   "regione": null,
+   "pubblicazione": "2026-12-01",
+   "scadenza": "2027-01-18",
+   "url": "https://pubblicitalegale.anticorruzione.it/bandi/73aa626a-3334-4a41-a841-88657d9b4101",
+   "link_gara": "https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml",
+   "punteggio": 0
   }
  ]
 }
