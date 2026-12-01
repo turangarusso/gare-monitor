@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:54:43Z",
+ "updated": "2026-12-01T00:07:33Z",
  "avvisi": [
   {
    "id": "41e04ab1-7efb-4590-880b-bdd44382ec33",
@@ -92,29 +92,6 @@
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
    "link_gara": "https://procurement-gruppoacea.app.jaggaer.com/",
    "punteggio": 1
-  },
-  {
-   "id": "dd2b4382-6bc4-4fc1-b283-fd7aba4906ee",
-   "momento": "manifestazione",
-   "titolo": "Servizio di assistenza informatica Hardware e Software (ambiente didattico e gestionale) dellAccademia Navale ano 2027",
-   "descrizione": "Servizio di assistenza informatica Hardware e Software (ambiente didattico e gestionale) dell Accademia Navale ano 2027",
-   "ente": "ACCADEMIA NAVALE",
-   "cf_ente": "80004080497",
-   "cig": "BDB93550AA",
-   "categorie": [
-    "Servizi di assistenza sistemi"
-   ],
-   "natura": "servizi",
-   "valore": 54000.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Livorno",
-   "regione": "Toscana",
-   "pubblicazione": "2026-11-10",
-   "scadenza": "2026-11-30",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/dd2b4382-6bc4-4fc1-b283-fd7aba4906ee",
-   "link_gara": "https://www.marina.difesa.it/documentazione/gare/marinaccad_livorno/Pagine/Servizio-di-assistenza-informatica-Hardware-e-Software-(ambiente-didattico-e-gestionale)-dell%E2%80%99Accademia-Navale-ano-2027.aspx",
-   "punteggio": 3
   },
   {
    "id": "4e39443e-9b1a-4d37-b70a-d7b3d81078b1",
