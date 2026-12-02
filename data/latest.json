@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:52:14Z",
+ "updated": "2026-12-02T09:04:40Z",
  "avvisi": [
   {
    "id": "41e04ab1-7efb-4590-880b-bdd44382ec33",
@@ -209,29 +209,6 @@
    "punteggio": 2
   },
   {
-   "id": "a84328f6-bf21-41c3-93e2-c8f317dd749a",
-   "momento": "manifestazione",
-   "titolo": "Avviso di indagine di mercato finalizzato all'individuazione di operatori economici da invitare alla procedura per il rinnovo dei servizi FortiCare e Unified Threat Protection (UTP) relativi a n. 2 firewall Fortinet F…",
-   "descrizione": "Avviso di indagine di mercato finalizzato all'individuazione di operatori economici da invitare alla procedura per il rinnovo dei servizi FortiCare e Unified Threat Protection (UTP) relativi a n. 2 firewall Fortinet FortiGate 600F, dalla naturale scadenza del 18/12/2026 fino al 31/12/2028.",
-   "ente": "COMUNE DI TORINO",
-   "cf_ente": "00514490010",
-   "cig": "BDF4A830DF",
-   "categorie": [
-    "Manutenzione di software di tecnologia dell'informazione"
-   ],
-   "natura": "servizi",
-   "valore": 67900.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Torino",
-   "regione": "Piemonte",
-   "pubblicazione": "2026-11-25",
-   "scadenza": "2026-12-01",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/a84328f6-bf21-41c3-93e2-c8f317dd749a",
-   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/83d7531d13040bf9",
-   "punteggio": 1
-  },
-  {
    "id": "e63c669d-6692-4f09-b536-00b8c75197f2",
    "momento": "gara",
    "titolo": "SERVIZIO DI CONNETTIVITÀ CON SISTEMA DI INTERCONNESSIONE DEDICATO PER LE SEDI DELL’A.S.P. FIRENZE MONTEDOMINI",
@@ -253,29 +230,6 @@
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/e63c669d-6692-4f09-b536-00b8c75197f2",
    "link_gara": "https://montedomini.acquistitelematici.it/tender-esiti/dettaglio/592",
    "punteggio": 0
-  },
-  {
-   "id": "0452d8fc-52ea-4ff6-8bee-70daf276ade2",
-   "momento": "manifestazione",
-   "titolo": "FORNITURA DI LICENZE SOFTWARE QLIK SENSE E QLIKVIEW E DEI SERVIZI DI ASSISTENZA SPECIALISTICA A SUPPORTO DELLA PIATTAFORMA DI BUSINESS INTELLIGENCE UTILIZZATA DALLE AZIENDE SANITARIE TERRITORIALI DELLA REGIONE MARCHE…",
-   "descrizione": "FORNITURA DI LICENZE SOFTWARE QLIK SENSE E QLIKVIEW E DEI SERVIZI DI ASSISTENZA SPECIALISTICA A SUPPORTO DELLA PIATTAFORMA DI BUSINESS INTELLIGENCE UTILIZZATA DALLE AZIENDE SANITARIE TERRITORIALI DELLA REGIONE MARCHE AI SENSI DELLART. 50, COMMA 1, LETTERA E) DEL D.LGS. N. 36/2023",
-   "ente": "ENTE REGIONE MARCHE",
-   "cf_ente": "80008630420",
-   "cig": "BDF9A5C550",
-   "categorie": [
-    "Pacchetti software e sistemi di informazione"
-   ],
-   "natura": "forniture",
-   "valore": 95265.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Ancona",
-   "regione": "Marche",
-   "pubblicazione": "2026-11-26",
-   "scadenza": "2026-12-01",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/0452d8fc-52ea-4ff6-8bee-70daf276ade2",
-   "link_gara": "https://appalti-ast2an.sanita.marche.it/PortaleAppalti/it/procedure/codice/G01602",
-   "punteggio": 3
   },
   {
    "id": "4fd22d48-90f4-4c58-b262-1350702285e9",
@@ -460,6 +414,29 @@
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/73aa626a-3334-4a41-a841-88657d9b4101",
    "link_gara": "https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml",
    "punteggio": 0
+  },
+  {
+   "id": "4adb1215-7c90-4fc1-87da-06e2fde513bf",
+   "momento": "gara",
+   "titolo": "PROCEDURA APERTA PER APPALTO DEL SERVIZIO DI GESTIONE, ASSISTENZA, SUPPORTO ED EVOLUZIONE DEL SISTEMA INFORMATICO COMUNALE PER UN PERIODO DI 4 ANNI DECORRENTI DAL 01/01/2027 AL 31/12/2030",
+   "descrizione": "PROCEDURA APERTA PER APPALTO DEL SERVIZIO DI GESTIONE, ASSISTENZA, SUPPORTO ED EVOLUZIONE DEL SISTEMA INFORMATICO COMUNALE PER UN PERIODO DI 4 ANNI DECORRENTI DAL 01/01/2027 AL 31/12/2030",
+   "ente": "COMUNE DI BESANA IN BRIANZA",
+   "cf_ente": "01556360152",
+   "cig": "BDA423B14D",
+   "categorie": [
+    "Servizi di consulenza e assistenza informatica"
+   ],
+   "natura": "servizi",
+   "valore": 172388.23,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Monza e della Brianza",
+   "regione": "Lombardia",
+   "pubblicazione": "2026-12-02",
+   "scadenza": "2026-12-06",
+   "url": "https://pubblicitalegale.anticorruzione.it/bandi/4adb1215-7c90-4fc1-87da-06e2fde513bf",
+   "link_gara": "https://besanainbrianza.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/5757583",
+   "punteggio": 1
   }
  ]
 }

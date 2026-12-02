@@ -1,5 +1,5 @@
-Run del 2026-12-01 23:52 UTC
+Run del 2026-12-02 09:04 UTC
 
 [riepilogo]
-43 avvisi scaricati, 5 tenuti, 4 nuovi, 19 esiti. Scarti: {'momento esito': 19, 'importo alto': 9, 'momento modifica': 10}
+70 avvisi scaricati, 6 tenuti, 1 nuovi, 32 esiti. Scarti: {'momento esito': 32, 'momento modifica': 19, 'importo alto': 10, 'momento altro': 2, 'scaduto': 1}
 
