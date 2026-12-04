@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-03T13:31:36Z",
+ "updated": "2026-12-04T05:57:00Z",
  "avvisi": [
-  {
-   "id": "41e04ab1-7efb-4590-880b-bdd44382ec33",
-   "momento": "gara",
-   "titolo": "ID 8517 - Fornitura di codici a catalogo per manutenzione della piattaforma firewalling utilizzata per le scuole per un periodo di 24 mesi",
-   "descrizione": "ID 8517 - Fornitura di codici a catalogo per manutenzione della piattaforma firewalling utilizzata per le scuole per un periodo di 24 mesi",
-   "ente": "INSIEL INFORMATICA PER IL SISTEMA DEGLI ENTI LOCALI SPA",
-   "cf_ente": "00118410323",
-   "cig": "BD8D0A0F37",
-   "categorie": [
-    "Pacchetti software per reti"
-   ],
-   "natura": "forniture",
-   "valore": 250000.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Trieste",
-   "regione": "Friuli-Venezia Giulia",
-   "pubblicazione": "2026-10-30",
-   "scadenza": "2026-12-03",
-   "url": "https://pubblicitalegale.anticorruzione.it/bandi/41e04ab1-7efb-4590-880b-bdd44382ec33",
-   "link_gara": "https://trasparenza.insiel.it/procedure?p=8517",
-   "punteggio": 1
-  },
   {
    "id": "1a586798-7548-47f4-ba88-29c994839b6d",
    "momento": "gara",
