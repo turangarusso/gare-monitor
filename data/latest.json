@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-04T19:44:04Z",
+ "updated": "2026-12-05T14:21:48Z",
  "avvisi": [
-  {
-   "id": "1a586798-7548-47f4-ba88-29c994839b6d",
-   "momento": "gara",
-   "titolo": "Servizio di aggiornamento del Laboratory Information Management System per la gestione delle attività del Laboratorio Centrale per la Banca Dati Nazionale del DNA",
-   "descrizione": "Servizio di aggiornamento del Laboratory Information Management System per la gestione delle attività del Laboratorio Centrale per la Banca Dati Nazionale del DNA",
-   "ente": "DIPARTIMENTO AMMINISTRAZIONE PENITENZIARIA",
-   "cf_ente": "80252050580",
-   "cig": "BD8A6E0B34",
-   "categorie": [
-    "Programmazione di software e servizi di consulenza"
-   ],
-   "natura": "servizi",
-   "valore": 190000.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Roma",
-   "regione": "Lazio",
-   "pubblicazione": "2026-10-30",
-   "scadenza": "2026-12-04",
-   "url": "https://pubblicitalegale.anticorruzione.it/bandi/1a586798-7548-47f4-ba88-29c994839b6d",
-   "link_gara": "https://www.acquistinretepa.it/bandi/aperta/gara-asp/96e95ef9b77dc020",
-   "punteggio": 0
-  },
   {
    "id": "d27b1693-38f3-42f0-aab8-18d0883c79d1",
    "momento": "gara",
@@ -117,52 +94,6 @@
    "punteggio": 2
   },
   {
-   "id": "a5b90385-9f2d-4e12-9387-a6a843d7f339",
-   "momento": "manifestazione",
-   "titolo": "Servizio di assistenza informatica, manutenzione dei sistemi, gestione dei backup, cybersicurezza, supporto GDPR e supporto amministrativo al servizio informatico comunale.",
-   "descrizione": "Servizio di assistenza informatica, manutenzione dei sistemi, gestione dei backup, cybersicurezza, supporto GDPR e supporto amministrativo al servizio informatico comunale.",
-   "ente": "COMUNE DI MONTE SAN SAVINO",
-   "cf_ente": "00272160516",
-   "cig": "BDE9972232",
-   "categorie": [
-    "Servizi informatici"
-   ],
-   "natura": "servizi",
-   "valore": 195000.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Arezzo",
-   "regione": "Toscana",
-   "pubblicazione": "2026-11-23",
-   "scadenza": "2026-12-04",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/a5b90385-9f2d-4e12-9387-a6a843d7f339",
-   "link_gara": "https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_f8c7af9f-eec3-4c7a-14639-1025f46dff3e",
-   "punteggio": 2
-  },
-  {
-   "id": "2bf965e3-3dc3-4a7c-b4ec-1d2167d5f530",
-   "momento": "manifestazione",
-   "titolo": "Manutenzione correttiva, evolutiva eadeguativa dei servizi informativi",
-   "descrizione": "Servizio di supporto per la manutenzione correttiva, evolutiva e adeguativa dei servizi informativi",
-   "ente": "UNIVERSITA' DEGLI STUDI DI TORINO",
-   "cf_ente": "80088230018",
-   "cig": "BDEFFB55C9",
-   "categorie": [
-    "Servizi di consulenza e assistenza informatica"
-   ],
-   "natura": "servizi",
-   "valore": 166400.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Torino",
-   "regione": "Piemonte",
-   "pubblicazione": "2026-11-24",
-   "scadenza": "2026-12-04",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/2bf965e3-3dc3-4a7c-b4ec-1d2167d5f530",
-   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/1438fbab0533a8c8",
-   "punteggio": 2
-  },
-  {
    "id": "971794ba-5515-4c18-b92e-ab2cf7f8ed3d",
    "momento": "manifestazione",
    "titolo": "SERVIZIO DI INTEGRAZIONE PACS PHILIPS CON VNA-PACS REGIONALE IN USO PRESSO I PRESIDI DELL’ASST DELLA FRANCIACORTA",
@@ -253,29 +184,6 @@
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/0fd94bdd-e3b4-4a32-a369-be0ca56746ab",
    "link_gara": "https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G06379",
    "punteggio": 4
-  },
-  {
-   "id": "4bb34673-690a-42d3-b9a8-2fd04d6f9cdf",
-   "momento": "manifestazione",
-   "titolo": "fornitura di licenze Veeam Backup & Replication versione 13 e servizi connessi",
-   "descrizione": "Avviso di indagine di mercato propedeutica all'affidamento ai sensi dell'art. 50, c. 1, lett. e) del d.lgs. 36/2023 per la fornitura di licenze software Veeam e servizi connessi per la durata di 5 anni",
-   "ente": "AZIENDA SANITARIA PROVINCIALE RG",
-   "cf_ente": "01426410880",
-   "cig": "BDFD1206FB",
-   "categorie": [
-    "Servizi di assistenza informatica"
-   ],
-   "natura": "forniture",
-   "valore": 140000.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "ISOLE",
-   "regione": null,
-   "pubblicazione": "2026-11-27",
-   "scadenza": "2026-12-04",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/4bb34673-690a-42d3-b9a8-2fd04d6f9cdf",
-   "link_gara": "https://app.albofornitori.it/alboeproc/albo_aspragusa",
-   "punteggio": 2
   },
   {
    "id": "18025de4-9180-424d-922a-a71be865b7a8",
