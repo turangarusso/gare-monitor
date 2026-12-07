@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:24:49Z",
+ "updated": "2026-12-07T16:59:16Z",
  "avvisi": [
   {
    "id": "d27b1693-38f3-42f0-aab8-18d0883c79d1",
@@ -299,29 +299,6 @@
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/73aa626a-3334-4a41-a841-88657d9b4101",
    "link_gara": "https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml",
    "punteggio": 0
-  },
-  {
-   "id": "4adb1215-7c90-4fc1-87da-06e2fde513bf",
-   "momento": "gara",
-   "titolo": "PROCEDURA APERTA PER APPALTO DEL SERVIZIO DI GESTIONE, ASSISTENZA, SUPPORTO ED EVOLUZIONE DEL SISTEMA INFORMATICO COMUNALE PER UN PERIODO DI 4 ANNI DECORRENTI DAL 01/01/2027 AL 31/12/2030",
-   "descrizione": "PROCEDURA APERTA PER APPALTO DEL SERVIZIO DI GESTIONE, ASSISTENZA, SUPPORTO ED EVOLUZIONE DEL SISTEMA INFORMATICO COMUNALE PER UN PERIODO DI 4 ANNI DECORRENTI DAL 01/01/2027 AL 31/12/2030",
-   "ente": "COMUNE DI BESANA IN BRIANZA",
-   "cf_ente": "01556360152",
-   "cig": "BDA423B14D",
-   "categorie": [
-    "Servizi di consulenza e assistenza informatica"
-   ],
-   "natura": "servizi",
-   "valore": 172388.23,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Monza e della Brianza",
-   "regione": "Lombardia",
-   "pubblicazione": "2026-12-02",
-   "scadenza": "2026-12-06",
-   "url": "https://pubblicitalegale.anticorruzione.it/bandi/4adb1215-7c90-4fc1-87da-06e2fde513bf",
-   "link_gara": "https://besanainbrianza.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/5757583",
-   "punteggio": 1
   }
  ]
 }
