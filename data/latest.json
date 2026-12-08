@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-07T16:59:16Z",
+ "updated": "2026-12-08T00:33:10Z",
  "avvisi": [
-  {
-   "id": "d27b1693-38f3-42f0-aab8-18d0883c79d1",
-   "momento": "gara",
-   "titolo": "AFFIDAMENTO DEL SERVIZIO DI DEPOSITO, CUSTODIA E GESTIONE IN OUTSOURCING DELL'ARCHIVIO DOCUMENTALE – CARTACEO DEL COMUNE DI MARCIANISE PER IL PERIODO DI ANNI TRE",
-   "descrizione": "AFFIDAMENTO DEL SERVIZIO DI DEPOSITO, CUSTODIA E GESTIONE IN OUTSOURCING DELL'ARCHIVIO DOCUMENTALE – CARTACEO DEL COMUNE DI MARCIANISE PER IL PERIODO DI ANNI TRE",
-   "ente": "COMUNE DI MARCIANISE",
-   "cf_ente": "93012960618",
-   "cig": "BD1F40FEB7",
-   "categorie": [
-    "Servizi di gestione documenti"
-   ],
-   "natura": "servizi",
-   "valore": 120296.64,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "MARCIANISE",
-   "regione": null,
-   "pubblicazione": "2026-11-05",
-   "scadenza": "2026-12-07",
-   "url": "https://pubblicitalegale.anticorruzione.it/bandi/d27b1693-38f3-42f0-aab8-18d0883c79d1",
-   "link_gara": "https://comunemarcianise.traspare.com/announcements/491",
-   "punteggio": 0
-  },
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
    "momento": "manifestazione",
@@ -91,29 +68,6 @@
    "scadenza": "2027-03-26",
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/78601266-aeed-475a-a96a-0b3a84f56ee3",
    "link_gara": "https://procurement-gruppoacea.app.jaggaer.com/",
-   "punteggio": 2
-  },
-  {
-   "id": "971794ba-5515-4c18-b92e-ab2cf7f8ed3d",
-   "momento": "manifestazione",
-   "titolo": "SERVIZIO DI INTEGRAZIONE PACS PHILIPS CON VNA-PACS REGIONALE IN USO PRESSO I PRESIDI DELL’ASST DELLA FRANCIACORTA",
-   "descrizione": "SERVIZIO DI INTEGRAZIONE PACS PHILIPS CON VNA-PACS REGIONALE IN USO PRESSO I PRESIDI DELL’ASST DELLA FRANCIACORTA",
-   "ente": "AZIENDA SOCIO SANITARIA TERRITORIALE DELLA FRANCIACORTA",
-   "cf_ente": "03775820982",
-   "cig": "BDEA20ECFB",
-   "categorie": [
-    "Servizi di manutenzione di sistemi e di assistenza"
-   ],
-   "natura": "servizi",
-   "valore": 75200.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Brescia",
-   "regione": "Lombardia",
-   "pubblicazione": "2026-11-24",
-   "scadenza": "2026-12-07",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/971794ba-5515-4c18-b92e-ab2cf7f8ed3d",
-   "link_gara": "https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml",
    "punteggio": 2
   },
   {
