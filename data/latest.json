@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:32:27Z",
+ "updated": "2026-12-10T20:53:24Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -207,6 +207,29 @@
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/73aa626a-3334-4a41-a841-88657d9b4101",
    "link_gara": "https://www.sintel.regione.lombardia.it/eprocdata/sintelSearch.xhtml",
    "punteggio": 0
+  },
+  {
+   "id": "043f1f71-af28-469c-b5c3-44776b32b607",
+   "momento": "manifestazione",
+   "titolo": "affidamento del servizio informatico di gestione amministrativo-contabile della Federazione Italiana Nuoto per il biennio 2027-2028.",
+   "descrizione": "affidamento del servizio informatico di gestione amministrativo-contabile della Federazione Italiana Nuoto per il biennio 2027-2028.",
+   "ente": "FEDERAZIONE ITALIANA NUOTO",
+   "cf_ente": "05284670584",
+   "cig": "BE2F7F696E",
+   "categorie": [
+    "Servizi di fornitura di software"
+   ],
+   "natura": "servizi",
+   "valore": 205000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "ITALIA",
+   "regione": null,
+   "pubblicazione": "2026-12-10",
+   "scadenza": "2026-12-19",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/043f1f71-af28-469c-b5c3-44776b32b607",
+   "link_gara": "https://federnuoto.acquistitelematici.it/tender/66",
+   "punteggio": 1
   }
  ]
 }
