@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:57:44Z",
+ "updated": "2026-12-10T01:32:27Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -94,29 +94,6 @@
    "punteggio": 0
   },
   {
-   "id": "4fd22d48-90f4-4c58-b262-1350702285e9",
-   "momento": "manifestazione",
-   "titolo": "Servizio di fornitura di software per la gestione dei sistemi ALPI e delle prestazioni aggiuntive (comprensiva di servizi di installazione, formazione, avviamento, help desk, manutenzione evolutiva a consumo)",
-   "descrizione": "Avviso manifestazione di interesse - Procedura negoziata ex art. 50, comma 1, lett. e) D.Lgs. 36/2023, finalizzata all'affidamento dellafornitura di una soluzione software per la gestione dei sistemi ALPI e delle prestazioni aggiuntive",
-   "ente": "ASL ROMA 4",
-   "cf_ente": "04743741003",
-   "cig": "BDFB292012",
-   "categorie": [
-    "Servizi di fornitura di software"
-   ],
-   "natura": "servizi",
-   "valore": 139000.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Roma",
-   "regione": "Lazio",
-   "pubblicazione": "2026-11-26",
-   "scadenza": "2026-12-09",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/4fd22d48-90f4-4c58-b262-1350702285e9",
-   "link_gara": "https://centraleacquisti.regione.lazio.it/bandi-e-strumenti-di-acquisto/dettaglio-bando?tipo_doc=BANDO_GARA_PORTALE&id_doc=24394855",
-   "punteggio": 2
-  },
-  {
    "id": "0fd94bdd-e3b4-4a32-a369-be0ca56746ab",
    "momento": "manifestazione",
    "titolo": "Manifestazione di interesse finalizzata all'indizione, ai sensi dell'art. 50, comma 1, lett. e) del d.lgs. 36/2023, della procedura negoziata per l'affidamento DEI SERVIZI DI PROGETTAZIONE E REALIZZAZIONE DEL SISTEMA…",
@@ -184,29 +161,6 @@
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/84f064f6-2eda-496e-b031-c966844dc79f",
    "link_gara": "https://app.albofornitori.it/alboeproc/albo_comunepositano",
    "punteggio": 5
-  },
-  {
-   "id": "61a68961-fa6e-422a-8dea-8af47144a93a",
-   "momento": "manifestazione",
-   "titolo": "L’AFFIDAMENTO DEL SERVIZIO INFORMATICO SAAS PER LA GESTIONE DIGITALIZZATA DELLE RICHIESTE TRASFERTE E DELLE NOTE SPESE",
-   "descrizione": "L’AFFIDAMENTO DEL SERVIZIO INFORMATICO SAAS PER LA GESTIONE DIGITALIZZATA DELLE RICHIESTE TRASFERTE E DELLE NOTE SPESE",
-   "ente": "FEDERAZIONE ITALIANA NUOTO",
-   "cf_ente": "05284670584",
-   "cig": "BE0C8C4305",
-   "categorie": [
-    "Servizi di fornitura di software"
-   ],
-   "natura": "servizi",
-   "valore": 215000.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "ITALIA",
-   "regione": null,
-   "pubblicazione": "2026-12-01",
-   "scadenza": "2026-12-09",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/61a68961-fa6e-422a-8dea-8af47144a93a",
-   "link_gara": "https://federnuoto.acquistitelematici.it/tender/61",
-   "punteggio": 1
   },
   {
    "id": "6c36cf68-86ff-4d4a-9261-13b50314cf4c",
