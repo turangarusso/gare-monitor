@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:27:06Z",
+ "updated": "2026-12-11T21:57:42Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -229,6 +229,75 @@
    "scadenza": "2026-12-19",
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/043f1f71-af28-469c-b5c3-44776b32b607",
    "link_gara": "https://federnuoto.acquistitelematici.it/tender/66",
+   "punteggio": 1
+  },
+  {
+   "id": "9c51c735-6889-4a0f-ac43-28cc323a50ae",
+   "momento": "manifestazione",
+   "titolo": "FORNITURA DELLA SUITE SOFTWARE SICR@WEB EVO IN MODALITÀ SAAS, COMPRENSIVA DI HOSTING, MANUTENZIONE, AGGIORNAMENTO E GESTIONE INFRASTRUTTURALE IN CLOUD E SERVIZI DI ASSISTENZA E FORMAZIONE AL PERSONALE DIPENDENTE TRIEN…",
+   "descrizione": "FORNITURA DELLA SUITE SOFTWARE SICR@WEB EVO IN MODALITÀ SAAS, COMPRENSIVA DI HOSTING, MANUTENZIONE, AGGIORNAMENTO E GESTIONE INFRASTRUTTURALE IN CLOUD E SERVIZI DI ASSISTENZA E FORMAZIONE AL PERSONALE DIPENDENTE TRIENNIO 2027–2029",
+   "ente": "COMUNE DI SAN VITO DEI NORMANNI",
+   "cf_ente": "81001650746",
+   "cig": "BE3B08246B",
+   "categorie": [
+    "Servizi di manutenzione e riparazione di software"
+   ],
+   "natura": "servizi",
+   "valore": 183369.55,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Brindisi",
+   "regione": "Puglia",
+   "pubblicazione": "2026-12-11",
+   "scadenza": "2026-12-28",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/9c51c735-6889-4a0f-ac43-28cc323a50ae",
+   "link_gara": "https://sanvitodeinormanni.tuttogare.it/gare/dettaglio.php?codice=1329",
+   "punteggio": 3
+  },
+  {
+   "id": "f4ad49f9-d6f9-4bc7-9497-eda1d3e6134d",
+   "momento": "gara",
+   "titolo": "PROCEDURA APERTA PER LA REALIZZAZIONE DEL PROGETTO GRAVINA DATA SMART - SVILUPPO DI UNA PIATTAFORMA DI DATA DRIVEN GOVERNANCE",
+   "descrizione": "PROCEDURA APERTA PER LA REALIZZAZIONE DEL PROGETTO GRAVINA DATA SMART - SVILUPPO DI UNA PIATTAFORMA DI DATA DRIVEN GOVERNANCE",
+   "ente": "COMUNE DI GRAVINA IN PUGLIA",
+   "cf_ente": "82000970721",
+   "cig": "BE36895986",
+   "categorie": [
+    "Servizi di sviluppo di software"
+   ],
+   "natura": "servizi",
+   "valore": 175000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Bari",
+   "regione": "Puglia",
+   "pubblicazione": "2026-12-11",
+   "scadenza": "2027-01-16",
+   "url": "https://pubblicitalegale.anticorruzione.it/bandi/f4ad49f9-d6f9-4bc7-9497-eda1d3e6134d",
+   "link_gara": "https://gravinainpuglia.traspare.com/announcements/750",
+   "punteggio": 2
+  },
+  {
+   "id": "a70f147c-6303-46fb-8812-7be1e378f2b5",
+   "momento": "gara",
+   "titolo": "GARA EUROPEA A PROCEDURA APERTA PER L’APPALTO DEL SERVIZIO DI COORDINAMENTO TECNICO, OPERATIVO E SUPPORTO SPECIALISTICO DEI SERVIZI INFORMATICI PER LA DURATA DI 36 MESI IN FAVORE DEL COMUNE DI LIMBIATE (MB), ESPLETATA…",
+   "descrizione": "GARA EUROPEA A PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023, PER L’APPALTO DEL SERVIZIO DI COORDINAMENTO TECNICO, OPERATIVO E SUPPORTO SPECIALISTICO DEI SERVIZI INFORMATICI PER LA DURATA DI 36 MESI IN FAVORE DEL COMUNE DI LIMBIATE (MB), ESPLETATA TRAMITE PIATTAFORMA TELEMATICA “ACQUISTI TELEMATICI” DI DIGITALPA S.R.L., CON IL CRITERIO DELL’OFFERTA ECONOMICAMENTE PIÙ VANTAGGIOSA SULLA BASE DEL MIGLIOR RAPPORTO QUALITÀ/PREZZO, AI SENSI DELL’ ART. 108 DEL D.LGS 36/2023 E SS.MM.II.",
+   "ente": "PROVINCIA DI MONZA E DELLA BRIANZA",
+   "cf_ente": "94616010156",
+   "cig": "BE2DA96BBA",
+   "categorie": [
+    "Servizi di gestione connessi all'informatica"
+   ],
+   "natura": "servizi",
+   "valore": 228000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Monza e della Brianza",
+   "regione": "Lombardia",
+   "pubblicazione": "2026-12-11",
+   "scadenza": "2027-01-14",
+   "url": "https://pubblicitalegale.anticorruzione.it/bandi/a70f147c-6303-46fb-8812-7be1e378f2b5",
+   "link_gara": "https://sua-mbcmm.acquistitelematici.it",
    "punteggio": 1
   }
  ]
