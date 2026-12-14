@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:56:10Z",
+ "updated": "2026-12-14T22:37:57Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -115,29 +115,6 @@
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/0fd94bdd-e3b4-4a32-a369-be0ca56746ab",
    "link_gara": "https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G06379",
    "punteggio": 4
-  },
-  {
-   "id": "18025de4-9180-424d-922a-a71be865b7a8",
-   "momento": "manifestazione",
-   "titolo": "Servizio continuativo di manutenzione tecnica e assistenza dei siti web in gestione alla Fondazione Dolomiti UNESCO (Lotto 1)",
-   "descrizione": "Servizio continuativo di manutenzione tecnica e assistenza dei siti web in gestione alla Fondazione Dolomiti UNESCO",
-   "ente": "DOLOMITI - DOLOMITEN - DOLOMITES - DOLOMITIS UNESCO",
-   "cf_ente": "93044760259",
-   "cig": "BE0469FCF3",
-   "categorie": [
-    "Servizi di assistenza informatica e di supporto"
-   ],
-   "natura": "servizi",
-   "valore": 22000.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "ITALIA",
-   "regione": null,
-   "pubblicazione": "2026-11-30",
-   "scadenza": "2026-12-13",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/18025de4-9180-424d-922a-a71be865b7a8",
-   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/2edfaee72e788de4",
-   "punteggio": 2
   },
   {
    "id": "84f064f6-2eda-496e-b031-c966844dc79f",
@@ -299,6 +276,98 @@
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/a70f147c-6303-46fb-8812-7be1e378f2b5",
    "link_gara": "https://sua-mbcmm.acquistitelematici.it",
    "punteggio": 1
+  },
+  {
+   "id": "ea5a1603-9f07-4589-b446-13fed594b56b",
+   "momento": "manifestazione",
+   "titolo": "Affidamento del servizio di Gestione completa della piattaforma ARES 3.0. Anagrafe Regionale dell’Edilizia Scolastica",
+   "descrizione": "Affidamento del servizio di Gestione completa della piattaforma ARES 3.0. Anagrafe Regionale dell’Edilizia Scolastica",
+   "ente": "REGIONE UMBRIA",
+   "cf_ente": "80000130544",
+   "cig": "BE3DC3EBA4",
+   "categorie": [
+    "Manutenzione di software di tecnologia dell'informazione"
+   ],
+   "natura": "servizi",
+   "valore": 198000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Perugia",
+   "regione": "Umbria",
+   "pubblicazione": "2026-12-14",
+   "scadenza": "2026-12-23",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/ea5a1603-9f07-4589-b446-13fed594b56b",
+   "link_gara": "https://app.albofornitori.it/alboeproc/albo_regioneumbria",
+   "punteggio": 2
+  },
+  {
+   "id": "c0a7c7f1-5acc-433f-bfcd-16880473cb24",
+   "momento": "manifestazione",
+   "titolo": "NEW Servizi SaaS Sicraweb EVO comprensivi di assistenza, manutenzione e accesso diretto alle basi dati (Lotto 1)",
+   "descrizione": "NEW Servizi SaaS Sicraweb EVO comprensivi di assistenza, manutenzione e accesso diretto alle basi dati",
+   "ente": "COMUNE DI CAPANNORI",
+   "cf_ente": "00170780464",
+   "cig": "BE3FFFFCEF",
+   "categorie": [
+    "Manutenzione di software di tecnologia dell'informazione"
+   ],
+   "natura": "servizi",
+   "valore": 168000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Lucca",
+   "regione": "Toscana",
+   "pubblicazione": "2026-12-14",
+   "scadenza": "2026-12-28",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/c0a7c7f1-5acc-433f-bfcd-16880473cb24",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/6c1245b97d3a4263",
+   "punteggio": 2
+  },
+  {
+   "id": "835a28f9-31eb-4703-aea9-9e700d73e15d",
+   "momento": "manifestazione",
+   "titolo": "Servizi SaaS Sicraweb EVO comprensivi di assistenza, manutenzione e accesso diretto alle basi dati (Lotto 1)",
+   "descrizione": "Servizi SaaS Sicraweb EVO comprensivi di assistenza, manutenzione e accesso diretto alle basi dati",
+   "ente": "COMUNE DI CAPANNORI",
+   "cf_ente": "00170780464",
+   "cig": "BE3B334DD0",
+   "categorie": [
+    "Manutenzione di software di tecnologia dell'informazione"
+   ],
+   "natura": "servizi",
+   "valore": 168000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Lucca",
+   "regione": "Toscana",
+   "pubblicazione": "2026-12-14",
+   "scadenza": "2026-12-28",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/835a28f9-31eb-4703-aea9-9e700d73e15d",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/728a077ce336c28a",
+   "punteggio": 2
+  },
+  {
+   "id": "6da25288-6682-4edb-97fd-b906c430688d",
+   "momento": "manifestazione",
+   "titolo": "Servizi SaaS Sicraweb EVO comprensivi di assistenza, manutenzione e accesso diretto alle basi dati (Lotto 1)",
+   "descrizione": "Servizi SaaS Sicraweb EVO comprensivi di assistenza, manutenzione e accesso diretto alle basi dati",
+   "ente": "COMUNE DI CAPANNORI",
+   "cf_ente": "00170780464",
+   "cig": "BE4051C52A",
+   "categorie": [
+    "Manutenzione di software di tecnologia dell'informazione"
+   ],
+   "natura": "servizi",
+   "valore": 168000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Lucca",
+   "regione": "Toscana",
+   "pubblicazione": "2026-12-14",
+   "scadenza": "2026-12-28",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/6da25288-6682-4edb-97fd-b906c430688d",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/d3b1d496744601a0",
+   "punteggio": 2
   }
  ]
 }
