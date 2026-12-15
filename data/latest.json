@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:37:57Z",
+ "updated": "2026-12-15T08:42:39Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -92,29 +92,6 @@
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/e63c669d-6692-4f09-b536-00b8c75197f2",
    "link_gara": "https://montedomini.acquistitelematici.it/tender-esiti/dettaglio/592",
    "punteggio": 0
-  },
-  {
-   "id": "0fd94bdd-e3b4-4a32-a369-be0ca56746ab",
-   "momento": "manifestazione",
-   "titolo": "Manifestazione di interesse finalizzata all'indizione, ai sensi dell'art. 50, comma 1, lett. e) del d.lgs. 36/2023, della procedura negoziata per l'affidamento DEI SERVIZI DI PROGETTAZIONE E REALIZZAZIONE DEL SISTEMA…",
-   "descrizione": "Manifestazione di interesse finalizzata all'indizione, ai sensi dell'art. 50, comma 1, lett. e) del d.lgs. 36/2023, della procedura negoziata per l'affidamento DEI SERVIZI DI PROGETTAZIONE E REALIZZAZIONE DEL SISTEMA DI COMUNICAZIONE E DEI CONTENUTI MULTIMEDIALI DELLA GALLERIA MUSEALE ARCHEOLOGICA DI PIAZZA MUNICIPIO, COMPRENSIVI DELLA PRODUZIONE AUDIOVISIVA, DELLA PROGETTAZIONE GRAFICA ED EDITORIALE, DEL SUPPORTO TECNICO ALLA PRODUZIONE DEI PANNELLI E DELLE DIDASCALIE, NONCHE' DELLE ATTIVITA' DI INSTALLAZIONE, CONFIGURAZIONE, INTEGRAZIONE, PROVA FUNZIONALE, MESSA IN ESERCIZIO E VERIFICA DI CONFORMITA' DEL SISTEMA MULTIMEDIALE",
-   "ente": "COMUNE DI NAPOLI",
-   "cf_ente": "80014890638",
-   "cig": "BE020BC916",
-   "categorie": [
-    "Servizi di programmazione di software di sistemi e di utente"
-   ],
-   "natura": "servizi",
-   "valore": 207600.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Napoli",
-   "regione": "Campania",
-   "pubblicazione": "2026-11-27",
-   "scadenza": "2026-12-14",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/0fd94bdd-e3b4-4a32-a369-be0ca56746ab",
-   "link_gara": "https://acquistitelematici.comune.napoli.it/PortaleAppalti/it/procedure/codice/G06379",
-   "punteggio": 4
   },
   {
    "id": "84f064f6-2eda-496e-b031-c966844dc79f",
@@ -367,6 +344,29 @@
    "scadenza": "2026-12-28",
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/6da25288-6682-4edb-97fd-b906c430688d",
    "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/d3b1d496744601a0",
+   "punteggio": 2
+  },
+  {
+   "id": "5ebae67e-51bb-4abc-9128-eb2c0b1b624d",
+   "momento": "manifestazione",
+   "titolo": "AFFIDAMENTO DI SERVIZI INFORMATICI DI ANALISI, SVILUPPO E PERSONALIZZAZIONE DI PIATTAFORME APPLICATIVE E PORTALI WEB PER SERVIZI CIVICI S.P.A.",
+   "descrizione": "AVVISO DI INDAGINE DI MERCATO PER L'AFFIDAMENTO DI SERVIZI INFORMATICI DI ANALISI, SVILUPPO E PERSONALIZZAZIONE DI PIATTAFORME APPLICATIVE E PORTALI WEB PER SERVIZI CIVICI S.P.A.",
+   "ente": "SERVIZI CIVICI S.P.A.",
+   "cf_ente": "05904071007",
+   "cig": "BE48545801",
+   "categorie": [
+    "Servizi informatici: consulenza, sviluppo di software, Internet e supporto"
+   ],
+   "natura": "servizi",
+   "valore": 139999.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Roma",
+   "regione": "Lazio",
+   "pubblicazione": "2026-12-15",
+   "scadenza": "2026-12-24",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/5ebae67e-51bb-4abc-9128-eb2c0b1b624d",
+   "link_gara": "https://app.albofornitori.it/alboeproc/albo_servizicivici",
    "punteggio": 2
   }
  ]
