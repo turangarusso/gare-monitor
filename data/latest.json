@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:03:11Z",
+ "updated": "2026-12-16T15:58:06Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -345,6 +345,52 @@
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/5ebae67e-51bb-4abc-9128-eb2c0b1b624d",
    "link_gara": "https://app.albofornitori.it/alboeproc/albo_servizicivici",
    "punteggio": 2
+  },
+  {
+   "id": "1e954166-35c1-4463-a974-ad7ed1e5d134",
+   "momento": "manifestazione",
+   "titolo": "Servizi SaaS relativi agli applicativi della suite gestionale in uso Sicraweb EVO, comprensivi di assistenza, manutenzione e accesso diretto alle basi dati (Lotto 1)",
+   "descrizione": "Servizi SaaS relativi agli applicativi della suite gestionale in uso Sicraweb EVO, comprensivi di assistenza, manutenzione e accesso diretto alle basi dati",
+   "ente": "COMUNE DI CAPANNORI",
+   "cf_ente": "00170780464",
+   "cig": "BE4A58DBAB",
+   "categorie": [
+    "Manutenzione di software di tecnologia dell'informazione"
+   ],
+   "natura": "servizi",
+   "valore": 168000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Lucca",
+   "regione": "Toscana",
+   "pubblicazione": "2026-12-16",
+   "scadenza": "2026-12-28",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/1e954166-35c1-4463-a974-ad7ed1e5d134",
+   "link_gara": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
+   "punteggio": 3
+  },
+  {
+   "id": "62528745-d099-4a0a-8cb0-c997515599a1",
+   "momento": "manifestazione",
+   "titolo": "Servizi SaaS relativi agli applicativi della suite gestionale in uso Sicraweb EVO, comprensivi di assistenza, manutenzione e accesso diretto alle basi dati (Lotto 1)",
+   "descrizione": "Servizi SaaS relativi agli applicativi della suite gestionale in uso Sicraweb EVO, comprensivi di assistenza, manutenzione e accesso diretto alle basi dati",
+   "ente": "COMUNE DI CAPANNORI",
+   "cf_ente": "00170780464",
+   "cig": "BE4B05E8B9",
+   "categorie": [
+    "Manutenzione di software di tecnologia dell'informazione"
+   ],
+   "natura": "servizi",
+   "valore": 168000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Lucca",
+   "regione": "Toscana",
+   "pubblicazione": "2026-12-16",
+   "scadenza": "2026-12-31",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/62528745-d099-4a0a-8cb0-c997515599a1",
+   "link_gara": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
+   "punteggio": 3
   }
  ]
 }
