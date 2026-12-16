@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:42:39Z",
+ "updated": "2026-12-16T01:10:43Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -22,29 +22,6 @@
    "scadenza": "2027-04-01",
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
    "link_gara": "https://procurement-gruppoacea.app.jaggaer.com/",
-   "punteggio": 1
-  },
-  {
-   "id": "4e39443e-9b1a-4d37-b70a-d7b3d81078b1",
-   "momento": "gara",
-   "titolo": "SERVIZIO TRIENNALE DI ASSISTENZA E MANUTENZIONE HARDWARE E SOFTWARE",
-   "descrizione": "PROCEDURA APERTA PER L’AFFIDAMENTO DEL SERVIZIO TRIENNALE DI ASSISTENZA E MANUTENZIONE HARDWARE E SOFTWARE RELATIVO A PERSONAL COMPUTER E PERIFERICHE PRESSO GLI UFFICI DELLA PROVINCIA DI FERRARA",
-   "ente": "PROVINCIA DI FERRARA",
-   "cf_ente": "00334500386",
-   "cig": "BDC8C45EA8",
-   "categorie": [
-    "Servizi di assistenza informatica per computer"
-   ],
-   "natura": "servizi",
-   "valore": 108196.73,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "FERRARA",
-   "regione": "Emilia-Romagna",
-   "pubblicazione": "2026-11-13",
-   "scadenza": "2026-12-15",
-   "url": "https://pubblicitalegale.anticorruzione.it/bandi/4e39443e-9b1a-4d37-b70a-d7b3d81078b1",
-   "link_gara": "https://intercenter.regione.emilia-romagna.it/trovabando/BANDO_GARA_PORTALE@18469073",
    "punteggio": 1
   },
   {
