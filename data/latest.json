@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:18:52Z",
+ "updated": "2026-12-17T11:40:24Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -391,6 +391,52 @@
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/62528745-d099-4a0a-8cb0-c997515599a1",
    "link_gara": "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/dettaglio-trasparenza?p_p_id=jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&p_p_col_id=column-2&p_p_col_count=1&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page-parent=451&_jcitygovmenutrasversaleleftcolumn_WAR_jcitygovalbiportlet_current-page=453",
    "punteggio": 3
+  },
+  {
+   "id": "59e8cf09-2748-41b3-a0f8-3d4492b9b727",
+   "momento": "gara",
+   "titolo": "AFFIDAMENTO DI SERVIZI DI SUPPORTO GESTIONALE ED OPERATIVO PER PROCEDIMENTI AMMINISTRATIVI E GESTIONALI",
+   "descrizione": "SERVIZI DI SUPPORTO GESTIONALE ED OPERATIVO PER PROCEDIMENTI AMMINISTRATIVI E GESTIONALI",
+   "ente": "COMUNE DI POSITANO",
+   "cf_ente": "80025630650",
+   "cig": "BE0A363A6C",
+   "categorie": [
+    "Servizi informatici: consulenza, sviluppo di software, Internet e supporto"
+   ],
+   "natura": "servizi",
+   "valore": 129730.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Salerno",
+   "regione": "Campania",
+   "pubblicazione": "2026-12-17",
+   "scadenza": "2026-12-28",
+   "url": "https://pubblicitalegale.anticorruzione.it/bandi/59e8cf09-2748-41b3-a0f8-3d4492b9b727",
+   "link_gara": "https://app.albofornitori.it/alboeproc/albo_comunepositano",
+   "punteggio": 5
+  },
+  {
+   "id": "de9350b8-a05d-44c5-ac3a-fd1f65b0bd2a",
+   "momento": "manifestazione",
+   "titolo": "INDAGINE DI MERCATO PER MANIFESTAZIONE D’INTERESSE FINALIZZATA ALLA INDIZIONE DI UNA PROCEDURA DI AFFIDAMENTO AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. 36/2023, PREVIA CONSULTAZIONE DI TUTTI GLI OPERATORI E…",
+   "descrizione": "INDAGINE DI MERCATO PER MANIFESTAZIONE D’INTERESSE FINALIZZATA ALLA INDIZIONE DI UNA PROCEDURA DI AFFIDAMENTO AI SENSI DELL’ART. 50, COMMA 1, LETT. B), DEL D.LGS. 36/2023, PREVIA CONSULTAZIONE DI TUTTI GLI OPERATORI ECONOMICI CHE MANIFESTANO INTERESSE (ART. 2 ALLEGATO II.1), PER L’AFFIDAMENTO DELLA FORNITURA, INSTALLAZIONE E CONFIGURAZIONE DI APPARATI E SERVIZI PER IL RINNOVO DELL'INFRASTRUTTURA INFORMATICA DELLE SEDI AMMINISTRATIVA E STIR DI GISEC S.P.A.",
+   "ente": "GISEC SPA",
+   "cf_ente": "03550730612",
+   "cig": "BE549F57CA",
+   "categorie": [
+    "Server"
+   ],
+   "natura": "forniture",
+   "valore": 87863.56,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Caserta",
+   "regione": "Campania",
+   "pubblicazione": "2026-12-17",
+   "scadenza": "2027-01-11",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/de9350b8-a05d-44c5-ac3a-fd1f65b0bd2a",
+   "link_gara": "https://gisecspa.albofornitori.net/tender/1482",
+   "punteggio": 4
   }
  ]
 }
