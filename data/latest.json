@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:14:02Z",
+ "updated": "2026-12-18T11:18:07Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -437,6 +437,52 @@
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/de9350b8-a05d-44c5-ac3a-fd1f65b0bd2a",
    "link_gara": "https://gisecspa.albofornitori.net/tender/1482",
    "punteggio": 4
+  },
+  {
+   "id": "7ddddcb5-1c96-4845-8f5f-21eaba63a104",
+   "momento": "manifestazione",
+   "titolo": "RDA 200101822: Progettazione tecnico-funzionale della piattaforma integrata Hybrid Threat Awareness per la Protezione delle Infrastrutture Critiche della Distribuzione Elettrica",
+   "descrizione": "RDA 200101822: Progettazione tecnico-funzionale della piattaforma integrata Hybrid Threat Awareness per la Protezione delle Infrastrutture Critiche della Distribuzione Elettrica",
+   "ente": "ARETI S.P.A.",
+   "cf_ente": "05816611007",
+   "cig": "BD1803542C",
+   "categorie": [
+    "Servizi di programmazione per l'assicurazione di qualità dei sistemi"
+   ],
+   "natura": "servizi",
+   "valore": 75000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Lazio",
+   "regione": "Lazio",
+   "pubblicazione": "2026-12-18",
+   "scadenza": "2026-12-31",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/7ddddcb5-1c96-4845-8f5f-21eaba63a104",
+   "link_gara": "https://procurement-gruppoacea.app.jaggaer.com/",
+   "punteggio": 2
+  },
+  {
+   "id": "ceaad018-832d-43df-92ce-ed55057e17a2",
+   "momento": "gara",
+   "titolo": "S26014 PROCEDURA DI GARA PER L'AFFIDAMENTO DEL SERVIZIO DI GESTIONE DELLE UTENZE INTESTATE AL COMUNE DI BARI, E LIQUIDAZIONE DELLE RELATIVE FATTURE, PER LA FORNITURA DI ENERGIA ELETTRICA, DI GAS NATURALE E IL SERVIZIO…",
+   "descrizione": "S26014 PROCEDURA DI GARA PER L'AFFIDAMENTO DEL SERVIZIO DI GESTIONE DELLE UTENZE INTESTATE AL COMUNE DI BARI, E LIQUIDAZIONE DELLE RELATIVE FATTURE, PER LA FORNITURA DI ENERGIA ELETTRICA, DI GAS NATURALE E IL SERVIZIO IDRICO INTEGRATO",
+   "ente": "COMUNE DI BARI",
+   "cf_ente": "80015010723",
+   "cig": "BE5BC2961A",
+   "categorie": [
+    "Servizi di gestione dati"
+   ],
+   "natura": "servizi",
+   "valore": 120132.54,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Bari",
+   "regione": "Puglia",
+   "pubblicazione": "2026-12-18",
+   "scadenza": "2027-01-29",
+   "url": "https://pubblicitalegale.anticorruzione.it/bandi/ceaad018-832d-43df-92ce-ed55057e17a2",
+   "link_gara": "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/S26014",
+   "punteggio": 0
   }
  ]
 }
