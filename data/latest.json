@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:48:44Z",
+ "updated": "2026-12-19T10:45:55Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -69,29 +69,6 @@
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/e63c669d-6692-4f09-b536-00b8c75197f2",
    "link_gara": "https://montedomini.acquistitelematici.it/tender-esiti/dettaglio/592",
    "punteggio": 0
-  },
-  {
-   "id": "84f064f6-2eda-496e-b031-c966844dc79f",
-   "momento": "gara",
-   "titolo": "AFFIDAMENTO DI SERVIZI DI SUPPORTO GESTIONALE ED OPERATIVO PER PROCEDIMENTI AMMINISTRATIVI E GESTIONALI",
-   "descrizione": "SERVIZI DI SUPPORTO GESTIONALE ED OPERATIVO PER PROCEDIMENTI AMMINISTRATIVI E GESTIONALI",
-   "ente": "COMUNE DI POSITANO",
-   "cf_ente": "80025630650",
-   "cig": "BE0A363A6C",
-   "categorie": [
-    "Servizi informatici: consulenza, sviluppo di software, Internet e supporto"
-   ],
-   "natura": "servizi",
-   "valore": 129730.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Salerno",
-   "regione": "Campania",
-   "pubblicazione": "2026-12-01",
-   "scadenza": "2026-12-18",
-   "url": "https://pubblicitalegale.anticorruzione.it/bandi/84f064f6-2eda-496e-b031-c966844dc79f",
-   "link_gara": "https://app.albofornitori.it/alboeproc/albo_comunepositano",
-   "punteggio": 5
   },
   {
    "id": "6c36cf68-86ff-4d4a-9261-13b50314cf4c",
