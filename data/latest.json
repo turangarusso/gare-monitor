@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:50:02Z",
+ "updated": "2026-12-21T12:58:13Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -437,6 +437,29 @@
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/ceaad018-832d-43df-92ce-ed55057e17a2",
    "link_gara": "https://portaleappalti.comune.bari.it/PortaleAppalti/it/procedure/codice/S26014",
    "punteggio": 0
+  },
+  {
+   "id": "bcd26f10-30b7-410d-921b-beb50aec3b78",
+   "momento": "gara",
+   "titolo": "AFFIDAMENTO DI UN ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO (ART. 59, C. 3) PER IL SERVIZIO DI CYBERSECURITY ED ASSISTENZA E MANUTENZIONE HARDWARE E SOFTWARE DEL SISTEMA INFORMATICO COMUNALE – TRIENNIO 2027-2029",
+   "descrizione": "AFFIDAMENTO DI UN ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO (ART. 59, C. 3) PER IL SERVIZIO DI CYBERSECURITY ED ASSISTENZA E MANUTENZIONE HARDWARE E SOFTWARE DEL SISTEMA INFORMATICO COMUNALE – TRIENNIO 2027-2029",
+   "ente": "COMUNE DI MONTOPOLI IN VAL D'ARNO",
+   "cf_ente": "82000270502",
+   "cig": "BE5FCD655F",
+   "categorie": [
+    "Servizi informatici"
+   ],
+   "natura": "servizi",
+   "valore": 73500.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Pisa",
+   "regione": "Toscana",
+   "pubblicazione": "2026-12-21",
+   "scadenza": "2027-01-18",
+   "url": "https://pubblicitalegale.anticorruzione.it/bandi/bcd26f10-30b7-410d-921b-beb50aec3b78",
+   "link_gara": "https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_c8f78dc9-5e84-41b8-a8ef-bd92802fabd5",
+   "punteggio": 2
   }
  ]
 }
