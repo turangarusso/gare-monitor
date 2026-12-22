@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:16:38Z",
+ "updated": "2026-12-22T12:41:15Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -69,29 +69,6 @@
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/e63c669d-6692-4f09-b536-00b8c75197f2",
    "link_gara": "https://montedomini.acquistitelematici.it/tender-esiti/dettaglio/592",
    "punteggio": 0
-  },
-  {
-   "id": "6c36cf68-86ff-4d4a-9261-13b50314cf4c",
-   "momento": "manifestazione",
-   "titolo": "Fornitura di Licenze duso della banca dati dei grafi stradali HERE",
-   "descrizione": "S - 53128 - Fornitura di Licenze banca dati dei grafi stradali HERE",
-   "ente": "CONSIP S.P.A.",
-   "cf_ente": "05359681003",
-   "cig": "BE0CDBBBDF",
-   "categorie": [
-    "Pacchetti software e sistemi di informazione"
-   ],
-   "natura": "forniture",
-   "valore": 215000.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Roma",
-   "regione": "Lazio",
-   "pubblicazione": "2026-12-01",
-   "scadenza": "2026-12-21",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/6c36cf68-86ff-4d4a-9261-13b50314cf4c",
-   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/881356f97512aa95",
-   "punteggio": 1
   },
   {
    "id": "73aa626a-3334-4a41-a841-88657d9b4101",
@@ -459,6 +436,52 @@
    "scadenza": "2027-01-18",
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/bcd26f10-30b7-410d-921b-beb50aec3b78",
    "link_gara": "https://webs.rete.toscana.it/sitat/trasparenza/#/procedura?uuid=START_c8f78dc9-5e84-41b8-a8ef-bd92802fabd5",
+   "punteggio": 2
+  },
+  {
+   "id": "25d2103c-72fb-438d-a5f3-58217a4815bc",
+   "momento": "manifestazione",
+   "titolo": "LICENZE SOFTWARE \"VEEAM DATA CLOUD FOR M365 ADVANCED\" (COD. VDC-M365-ADV-2Y) DESTINATE ALLE STRUTTURE DELL'ASL TO4 PER UN PERIODO DI 24 MESI (Lotto 1)",
+   "descrizione": "LICENZE SOFTWARE \"VEEAM DATA CLOUD FOR M365 ADVANCED\" (COD. VDC-M365-ADV-2Y) DESTINATE ALLE STRUTTURE DELL'ASL TO4 PER UN PERIODO DI 24 MESI",
+   "ente": "AZIENDA SANITARIA LOCALE TO4",
+   "cf_ente": "09736160012",
+   "cig": "BE65868652",
+   "categorie": [
+    "Pacchetti software IT"
+   ],
+   "natura": "forniture",
+   "valore": 200000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Torino",
+   "regione": "Piemonte",
+   "pubblicazione": "2026-12-22",
+   "scadenza": "2026-12-28",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/25d2103c-72fb-438d-a5f3-58217a4815bc",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/6feae7f6d97f7caa",
+   "punteggio": 2
+  },
+  {
+   "id": "8e357c73-184b-4fcc-b4cb-cf5814167ca1",
+   "momento": "manifestazione",
+   "titolo": "LICENZE SOFTWARE \"VEEAM DATA PLATFORM ADVANCED\" (COD. VDP-ADV-SUB-4Y) E \"VEEAM DATA CLOUD VAULT ADVANCED\" (COD. VDC-VLT-ADV-4Y) DESTINATE ALLE STRUTTURE DELL'ASL TO4 PER UN PERIODO DI 48 MESI (Lotto 1)",
+   "descrizione": "LICENZE SOFTWARE \"VEEAM DATA PLATFORM ADVANCED\" (COD. VDP-ADV-SUB-4Y) E \"VEEAM DATA CLOUD VAULT ADVANCED\" (COD. VDC-VLT-ADV-4Y) DESTINATE ALLE STRUTTURE DELL'ASL TO4 PER UN PERIODO DI 48 MESI",
+   "ente": "AZIENDA SANITARIA LOCALE TO4",
+   "cf_ente": "09736160012",
+   "cig": "BE67D2CD57",
+   "categorie": [
+    "Pacchetti software IT"
+   ],
+   "natura": "forniture",
+   "valore": 214000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Torino",
+   "regione": "Piemonte",
+   "pubblicazione": "2026-12-22",
+   "scadenza": "2027-01-04",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/8e357c73-184b-4fcc-b4cb-cf5814167ca1",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/f2764dabe1d1b06e",
    "punteggio": 2
   }
  ]
