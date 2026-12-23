@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:59:06Z",
+ "updated": "2026-12-23T12:18:34Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -483,6 +483,144 @@
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/8e357c73-184b-4fcc-b4cb-cf5814167ca1",
    "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/f2764dabe1d1b06e",
    "punteggio": 2
+  },
+  {
+   "id": "34fdcd12-0175-4813-8f3f-5fcc03264783",
+   "momento": "gara",
+   "titolo": "Servizio di manutenzione evolutiva delle piattaforme digitali ARIF (App mobile, Web App e Web Gis) per la gestione dei dati nell’ambito del monitoraggio della Xylella Fastidiosa",
+   "descrizione": "Servizio di manutenzione evolutiva delle piattaforme digitali ARIF (App mobile, Web App e Web Gis) per la gestione dei dati nell’ambito del monitoraggio della Xylella Fastidiosa e del supporto tecnico-operativo nella gestione delle attività di monitoraggio in campo",
+   "ente": "AGENZIA REGIONALE PER LE ATTIVITA' IRRIGUE E FORESTALI",
+   "cf_ente": "07026760723",
+   "cig": "BE7059F752",
+   "categorie": [
+    "Servizi di assistenza informatica e di supporto"
+   ],
+   "natura": "servizi",
+   "valore": 160000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Bari",
+   "regione": "Puglia",
+   "pubblicazione": "2026-12-23",
+   "scadenza": "2027-01-11",
+   "url": "https://pubblicitalegale.anticorruzione.it/bandi/34fdcd12-0175-4813-8f3f-5fcc03264783",
+   "link_gara": "https://arifpuglia.tuttogare.it/gare/dettaglio.php?codice=320",
+   "punteggio": 3
+  },
+  {
+   "id": "8ae2cf8c-75b9-4d5e-8a7a-c672d984d474",
+   "momento": "manifestazione",
+   "titolo": "Affidamento dei servizi di assistenza e manutenzione degli applicativi software EmoNet e As.Ter.-MedLeg dell’operatore economico GPI S.p.A. in uso presso l’ASST di Cremona",
+   "descrizione": "Procedura negoziata espletata ai sensi dell'art. 76, comma 2, lett. b) del D.Lgs. 36/2023 per l’affidamento dei servizi di assistenza e manutenzione degli applicativi software EmoNet e As.Ter.-MedLeg dell’operatore economico GPI S.p.A. in uso presso l’ASST di Cremona",
+   "ente": "AZIENDA SOCIO-SANITARIA TERRITORIALE DI CREMONA",
+   "cf_ente": "01629400191",
+   "cig": "BE72BE1995",
+   "categorie": [
+    "Servizi di consulenza e assistenza informatica"
+   ],
+   "natura": "servizi",
+   "valore": 196353.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Cremona",
+   "regione": "Lombardia",
+   "pubblicazione": "2026-12-23",
+   "scadenza": "2026-12-29",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/8ae2cf8c-75b9-4d5e-8a7a-c672d984d474",
+   "link_gara": "https://www.asst-cremona.it/bandi",
+   "punteggio": 2
+  },
+  {
+   "id": "67c686e4-ce69-4692-ab66-cb86c2205ba5",
+   "momento": "manifestazione",
+   "titolo": "Servizi di manutenzione ed assistenza dell’applicativo Medware dell’operatore economico SINED S.r.l. in uso presso l’ASST di Cremona",
+   "descrizione": "Procedura negoziata espletata ai sensi dell'art. 76, comma 2, lett. b) del D.Lgs. 36/2023 per l’affidamento dei servizi di manutenzione ed assistenza dell’applicativo Medware dell’operatore economico SINED S.r.l. in uso presso l’ASST di Cremona",
+   "ente": "AZIENDA SOCIO-SANITARIA TERRITORIALE DI CREMONA",
+   "cf_ente": "01629400191",
+   "cig": "BE710D8A31",
+   "categorie": [
+    "Servizi di consulenza e assistenza informatica"
+   ],
+   "natura": "servizi",
+   "valore": 202884.8,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Cremona",
+   "regione": "Lombardia",
+   "pubblicazione": "2026-12-23",
+   "scadenza": "2026-12-29",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/67c686e4-ce69-4692-ab66-cb86c2205ba5",
+   "link_gara": "https://www.asst-cremona.it/bandi",
+   "punteggio": 2
+  },
+  {
+   "id": "34a07abc-1dab-4efb-a845-3c2d1c816f9a",
+   "momento": "manifestazione",
+   "titolo": "LICENZE SOFTWARE \"VEEAM DATA CLOUD FOR M365 ADVANCED\" (COD. VDC-M365-ADV-2Y) (DURATA 24 MESI) (Lotto 1)",
+   "descrizione": "LICENZE SOFTWARE \"VEEAM DATA CLOUD FOR M365 ADVANCED\" (COD. VDC-M365-ADV-2Y) (DURATA 24 MESI)",
+   "ente": "AZIENDA SANITARIA LOCALE TO4",
+   "cf_ente": "09736160012",
+   "cig": "BE6D75A884",
+   "categorie": [
+    "Pacchetti software IT"
+   ],
+   "natura": "forniture",
+   "valore": 200000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Torino",
+   "regione": "Piemonte",
+   "pubblicazione": "2026-12-23",
+   "scadenza": "2027-01-04",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/34a07abc-1dab-4efb-a845-3c2d1c816f9a",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/c46ac5e0b8cd82ec",
+   "punteggio": 2
+  },
+  {
+   "id": "9d2875ed-e1d2-4ffe-9aa4-51eb2cedfbb6",
+   "momento": "manifestazione",
+   "titolo": "LICENZE SOFTWARE \"VEEAM DATA PLATFORM ADVANCED\" (COD. VDP-ADV-SUB-4Y) - PER MESI 48 (Lotto 1)",
+   "descrizione": "LICENZE SOFTWARE \"VEEAM DATA PLATFORM ADVANCED\" (COD. VDP-ADV-SUB-4Y) - PER MESI 48",
+   "ente": "AZIENDA SANITARIA LOCALE TO4",
+   "cf_ente": "09736160012",
+   "cig": "BE7338EF25",
+   "categorie": [
+    "Pacchetti software IT"
+   ],
+   "natura": "forniture",
+   "valore": 214000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Torino",
+   "regione": "Piemonte",
+   "pubblicazione": "2026-12-23",
+   "scadenza": "2027-01-07",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/9d2875ed-e1d2-4ffe-9aa4-51eb2cedfbb6",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/0930eb7fdac6fbd8",
+   "punteggio": 1
+  },
+  {
+   "id": "a713beaf-9f57-464f-b58a-bcc560608db1",
+   "momento": "gara",
+   "titolo": "PROCEDURA APERTA PER L’AFFIDAMENTO DEL SERVIZIO DI MANUTENZIONE DEL SISTEMA WI-FI E DI VIDEOSORVEGLIANZA ESISTENTE NEL COMUNE DI VELLETRI ANNI 2027 – 2028 – 2029 – 2030_2031,",
+   "descrizione": "PROCEDURA APERTA PER L’AFFIDAMENTO DEL SERVIZIO DI MANUTENZIONE DEL SISTEMA WI-FI E DI VIDEOSORVEGLIANZA ESISTENTE NEL COMUNE DI VELLETRI ANNI 2027 – 2028 – 2029 – 2030_2031,",
+   "ente": "CENTRALE UNICA DI COMMITTENZA VELLETRI - LARIANO- VELLETRI SERVIZI S.P.A - VOLSCA AMBIENTE E SERVIZI SPA",
+   "cf_ente": "CFAVCP-0000DE3",
+   "cig": "BE6FCE53C5",
+   "categorie": [
+    "Servizi di assistenza software"
+   ],
+   "natura": "servizi",
+   "valore": 175000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Roma",
+   "regione": "Lazio",
+   "pubblicazione": "2026-12-23",
+   "scadenza": "2027-01-25",
+   "url": "https://pubblicitalegale.anticorruzione.it/bandi/a713beaf-9f57-464f-b58a-bcc560608db1",
+   "link_gara": "https://velletri.traspare.com/announcements/2581",
+   "punteggio": 1
   }
  ]
 }
