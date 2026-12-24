@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:55:17Z",
+ "updated": "2026-12-24T12:27:24Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -161,29 +161,6 @@
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/a70f147c-6303-46fb-8812-7be1e378f2b5",
    "link_gara": "https://sua-mbcmm.acquistitelematici.it",
    "punteggio": 1
-  },
-  {
-   "id": "ea5a1603-9f07-4589-b446-13fed594b56b",
-   "momento": "manifestazione",
-   "titolo": "Affidamento del servizio di Gestione completa della piattaforma ARES 3.0. Anagrafe Regionale dell’Edilizia Scolastica",
-   "descrizione": "Affidamento del servizio di Gestione completa della piattaforma ARES 3.0. Anagrafe Regionale dell’Edilizia Scolastica",
-   "ente": "REGIONE UMBRIA",
-   "cf_ente": "80000130544",
-   "cig": "BE3DC3EBA4",
-   "categorie": [
-    "Manutenzione di software di tecnologia dell'informazione"
-   ],
-   "natura": "servizi",
-   "valore": 198000.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Perugia",
-   "regione": "Umbria",
-   "pubblicazione": "2026-12-14",
-   "scadenza": "2026-12-23",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/ea5a1603-9f07-4589-b446-13fed594b56b",
-   "link_gara": "https://app.albofornitori.it/alboeproc/albo_regioneumbria",
-   "punteggio": 2
   },
   {
    "id": "c0a7c7f1-5acc-433f-bfcd-16880473cb24",
@@ -620,6 +597,52 @@
    "scadenza": "2027-01-25",
    "url": "https://pubblicitalegale.anticorruzione.it/bandi/a713beaf-9f57-464f-b58a-bcc560608db1",
    "link_gara": "https://velletri.traspare.com/announcements/2581",
+   "punteggio": 1
+  },
+  {
+   "id": "291938bd-a30b-4cff-b338-2f11196de704",
+   "momento": "manifestazione",
+   "titolo": "LICENZE SOFTWARE \"VEEAM DATA CLOUD FOR M365 ADVANCED\" (COD. VDC-M365-ADV-2Y) (DURATA 24 MESI) (Lotto 1)",
+   "descrizione": "LICENZE SOFTWARE \"VEEAM DATA CLOUD FOR M365 ADVANCED\" (COD. VDC-M365-ADV-2Y) (DURATA 24 MESI)",
+   "ente": "AZIENDA SANITARIA LOCALE TO4",
+   "cf_ente": "09736160012",
+   "cig": "BE75041E15",
+   "categorie": [
+    "Pacchetti software IT"
+   ],
+   "natura": "forniture",
+   "valore": 200000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Torino",
+   "regione": "Piemonte",
+   "pubblicazione": "2026-12-24",
+   "scadenza": "2027-01-07",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/291938bd-a30b-4cff-b338-2f11196de704",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/335a8acdf991e158",
+   "punteggio": 2
+  },
+  {
+   "id": "d0106b4b-e071-4952-9afd-6334c716638f",
+   "momento": "manifestazione",
+   "titolo": "INDAGINE DI MERCATO PROPEDEUTICA ALLA PROCEDURA NEGOZIATA PER L'AFFIDAMENTO DEL SISTEMA INFORMATIVO PER LA GESTIONE INTEGRATA DEI SERVIZI CIMITERIALI – TRIENNIO 2027-2029.",
+   "descrizione": "INDAGINE DI MERCATO PROPEDEUTICA ALLA PROCEDURA NEGOZIATA PER L'AFFIDAMENTO DEL SISTEMA INFORMATIVO PER LA GESTIONE INTEGRATA DEI SERVIZI CIMITERIALI – TRIENNIO 2027-2029.",
+   "ente": "ACCORDO CONVENZIONALE CONSORTILE PER L'ISTITUZIONE DELLA CENTRALE UNICA DI COMMITTENZA COMUNI DI CAMPOMARINO, GUGLIONESI E TERMOLI",
+   "cf_ente": "CFAVCP-0000E35",
+   "cig": "BE7A3B9F83",
+   "categorie": [
+    "Servizi di fornitura di software"
+   ],
+   "natura": "servizi",
+   "valore": 50500.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Campobasso",
+   "regione": "Molise",
+   "pubblicazione": "2026-12-24",
+   "scadenza": "2027-01-07",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/d0106b4b-e071-4952-9afd-6334c716638f",
+   "link_gara": "https://comunetermoli.traspare.com/announcements/3234",
    "punteggio": 1
   }
  ]
