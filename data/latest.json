@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:47:27Z",
+ "updated": "2026-12-25T12:12:45Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -229,29 +229,6 @@
    "scadenza": "2026-12-28",
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/6da25288-6682-4edb-97fd-b906c430688d",
    "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/d3b1d496744601a0",
-   "punteggio": 2
-  },
-  {
-   "id": "5ebae67e-51bb-4abc-9128-eb2c0b1b624d",
-   "momento": "manifestazione",
-   "titolo": "AFFIDAMENTO DI SERVIZI INFORMATICI DI ANALISI, SVILUPPO E PERSONALIZZAZIONE DI PIATTAFORME APPLICATIVE E PORTALI WEB PER SERVIZI CIVICI S.P.A.",
-   "descrizione": "AVVISO DI INDAGINE DI MERCATO PER L'AFFIDAMENTO DI SERVIZI INFORMATICI DI ANALISI, SVILUPPO E PERSONALIZZAZIONE DI PIATTAFORME APPLICATIVE E PORTALI WEB PER SERVIZI CIVICI S.P.A.",
-   "ente": "SERVIZI CIVICI S.P.A.",
-   "cf_ente": "05904071007",
-   "cig": "BE48545801",
-   "categorie": [
-    "Servizi informatici: consulenza, sviluppo di software, Internet e supporto"
-   ],
-   "natura": "servizi",
-   "valore": 139999.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Roma",
-   "regione": "Lazio",
-   "pubblicazione": "2026-12-15",
-   "scadenza": "2026-12-24",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/5ebae67e-51bb-4abc-9128-eb2c0b1b624d",
-   "link_gara": "https://app.albofornitori.it/alboeproc/albo_servizicivici",
    "punteggio": 2
   },
   {
