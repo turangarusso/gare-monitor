@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:53:14Z",
+ "updated": "2026-12-30T12:50:05Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -278,52 +278,6 @@
    "punteggio": 3
   },
   {
-   "id": "8ae2cf8c-75b9-4d5e-8a7a-c672d984d474",
-   "momento": "manifestazione",
-   "titolo": "Affidamento dei servizi di assistenza e manutenzione degli applicativi software EmoNet e As.Ter.-MedLeg dell’operatore economico GPI S.p.A. in uso presso l’ASST di Cremona",
-   "descrizione": "Procedura negoziata espletata ai sensi dell'art. 76, comma 2, lett. b) del D.Lgs. 36/2023 per l’affidamento dei servizi di assistenza e manutenzione degli applicativi software EmoNet e As.Ter.-MedLeg dell’operatore economico GPI S.p.A. in uso presso l’ASST di Cremona",
-   "ente": "AZIENDA SOCIO-SANITARIA TERRITORIALE DI CREMONA",
-   "cf_ente": "01629400191",
-   "cig": "BE72BE1995",
-   "categorie": [
-    "Servizi di consulenza e assistenza informatica"
-   ],
-   "natura": "servizi",
-   "valore": 196353.0,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Cremona",
-   "regione": "Lombardia",
-   "pubblicazione": "2026-12-23",
-   "scadenza": "2026-12-29",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/8ae2cf8c-75b9-4d5e-8a7a-c672d984d474",
-   "link_gara": "https://www.asst-cremona.it/bandi",
-   "punteggio": 2
-  },
-  {
-   "id": "67c686e4-ce69-4692-ab66-cb86c2205ba5",
-   "momento": "manifestazione",
-   "titolo": "Servizi di manutenzione ed assistenza dell’applicativo Medware dell’operatore economico SINED S.r.l. in uso presso l’ASST di Cremona",
-   "descrizione": "Procedura negoziata espletata ai sensi dell'art. 76, comma 2, lett. b) del D.Lgs. 36/2023 per l’affidamento dei servizi di manutenzione ed assistenza dell’applicativo Medware dell’operatore economico SINED S.r.l. in uso presso l’ASST di Cremona",
-   "ente": "AZIENDA SOCIO-SANITARIA TERRITORIALE DI CREMONA",
-   "cf_ente": "01629400191",
-   "cig": "BE710D8A31",
-   "categorie": [
-    "Servizi di consulenza e assistenza informatica"
-   ],
-   "natura": "servizi",
-   "valore": 202884.8,
-   "valore_aggiudicato": null,
-   "aggiudicatari": [],
-   "luogo": "Cremona",
-   "regione": "Lombardia",
-   "pubblicazione": "2026-12-23",
-   "scadenza": "2026-12-29",
-   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/67c686e4-ce69-4692-ab66-cb86c2205ba5",
-   "link_gara": "https://www.asst-cremona.it/bandi",
-   "punteggio": 2
-  },
-  {
    "id": "34a07abc-1dab-4efb-a845-3c2d1c816f9a",
    "momento": "manifestazione",
    "titolo": "LICENZE SOFTWARE \"VEEAM DATA CLOUD FOR M365 ADVANCED\" (COD. VDC-M365-ADV-2Y) (DURATA 24 MESI) (Lotto 1)",
@@ -437,6 +391,29 @@
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/d0106b4b-e071-4952-9afd-6334c716638f",
    "link_gara": "https://comunetermoli.traspare.com/announcements/3234",
    "punteggio": 1
+  },
+  {
+   "id": "f10cfe94-35c8-4cce-b70f-7d9ec7aeefaf",
+   "momento": "manifestazione",
+   "titolo": "servizio di assistenza informatica del comune di corsano (Lotto 1)",
+   "descrizione": "servizio di assistenza informatica del comune di corsano",
+   "ente": "COMUNE DI CORSANO",
+   "cf_ente": "00392220752",
+   "cig": "BE863B3C14",
+   "categorie": [
+    "Servizi informatici"
+   ],
+   "natura": "servizi",
+   "valore": 24000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Lecce",
+   "regione": "Puglia",
+   "pubblicazione": "2026-12-30",
+   "scadenza": "2027-01-14",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/f10cfe94-35c8-4cce-b70f-7d9ec7aeefaf",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/c5cd9b858a199915",
+   "punteggio": 2
   }
  ]
 }
