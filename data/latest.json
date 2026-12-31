@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:29:31Z",
+ "updated": "2026-12-31T13:05:46Z",
  "avvisi": [
   {
    "id": "e5989d42-1fc4-4fcc-93e3-9cf573d3865e",
@@ -414,6 +414,75 @@
    "url": "https://pubblicitalegale.anticorruzione.it/avvisi/f10cfe94-35c8-4cce-b70f-7d9ec7aeefaf",
    "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/c5cd9b858a199915",
    "punteggio": 2
+  },
+  {
+   "id": "97cc2674-4047-4ed6-adf1-676f531a3298",
+   "momento": "manifestazione",
+   "titolo": "servizio di assistenza informatica del comune di corsano (Lotto 1)",
+   "descrizione": "servizio di assistenza informatica del comune di corsano",
+   "ente": "COMUNE DI CORSANO",
+   "cf_ente": "00392220752",
+   "cig": "BE8B483C5B",
+   "categorie": [
+    "Servizi di assistenza informatica e di supporto"
+   ],
+   "natura": "servizi",
+   "valore": 24000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Lecce",
+   "regione": "Puglia",
+   "pubblicazione": "2026-12-31",
+   "scadenza": "2027-01-28",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/97cc2674-4047-4ed6-adf1-676f531a3298",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/4a533c93338e7bb3",
+   "punteggio": 2
+  },
+  {
+   "id": "40afbd59-6628-41ca-a7cb-68a900fbacd7",
+   "momento": "manifestazione",
+   "titolo": "Avviso pubblico di indagine di mercato per manifestazione di interesse ai sensi dell'art. 50, comma 1, lett. e) e dell'art. 49, comma 5, del D.Lgs. 36/2023, finalizzato ad individuare gli operatori economici da invita…",
+   "descrizione": "Avviso pubblico di indagine di mercato per manifestazione di interesse ai sensi dell'art. 50, comma 1, lett. e) e dell'art. 49, comma 5, del D.Lgs. 36/2023, finalizzato ad individuare gli operatori economici da invitare alla successiva procedura negoziata senza bando/RdO su MePA per l'affidamento del servizio di monitoraggio dell'andamento del comparto alberghiero con riferimento al perimetro della Provincia di Brescia, per il periodo dal 01/04/2027 al 31/12/2027, con opzione di rinnovo per le annualità 2028 e 2029.",
+   "ente": "VISIT BRESCIA SOC. CONS. A R.L.",
+   "cf_ente": "02403340983",
+   "cig": "BE8DEA2EC4",
+   "categorie": [
+    "Servizi di acquisizione dati"
+   ],
+   "natura": "servizi",
+   "valore": 115500.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "Brescia",
+   "regione": "Lombardia",
+   "pubblicazione": "2026-12-31",
+   "scadenza": "2027-01-14",
+   "url": "https://pubblicitalegale.anticorruzione.it/avvisi/40afbd59-6628-41ca-a7cb-68a900fbacd7",
+   "link_gara": "https://www.acquistinretepa.it/bandi/negoziata/adi/3a72567a571b812e",
+   "punteggio": 1
+  },
+  {
+   "id": "22666b1e-0f1e-4194-bc0b-fbc4180c7822",
+   "momento": "gara",
+   "titolo": "7070790 - lotto 1",
+   "descrizione": "PROCEDURA TELEMATICA APERTA TRAMITE RDO SUL MEPA, AI SENSI DELL ART 71 DEL DLGS 36 DEL 2023 E SSMMII, PER AFFIDAMENTO DEL SERVIZIO DI CUSTODIA, DIGITALIZZAZIONE E GESTIONE DEL PORTALE WEB DELLE PRATICHE EDILIZIE DEL COMUNE DI QUARTO PER ANNI CINQUE",
+   "ente": "COMUNE DI QUARTO",
+   "cf_ente": "01457180634",
+   "cig": "BE8C4BCF84",
+   "categorie": [
+    "Servizi di gestione documenti"
+   ],
+   "natura": "servizi",
+   "valore": 134000.0,
+   "valore_aggiudicato": null,
+   "aggiudicatari": [],
+   "luogo": "QUARTO",
+   "regione": null,
+   "pubblicazione": "2026-12-31",
+   "scadenza": "2027-02-04",
+   "url": "https://pubblicitalegale.anticorruzione.it/bandi/22666b1e-0f1e-4194-bc0b-fbc4180c7822",
+   "link_gara": "https://www.acquistinretepa.it/bandi/aperta/gara-asp/fe6892a6e18e77a0",
+   "punteggio": 1
   }
  ]
 }
