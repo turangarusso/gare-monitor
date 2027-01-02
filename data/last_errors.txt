@@ -1,5 +1,5 @@
-Run del 2027-01-01 18:53 UTC
+Run del 2027-01-02 12:13 UTC
 
 [riepilogo]
-128 avvisi scaricati, 4 tenuti, 0 nuovi, 63 esiti. Scarti: {'momento esito': 63, 'momento altro': 16, 'importo alto': 18, 'momento modifica': 27}
+95 avvisi scaricati, 4 tenuti, 0 nuovi, 43 esiti. Scarti: {'momento esito': 43, 'momento altro': 16, 'importo alto': 14, 'momento modifica': 18}
 
